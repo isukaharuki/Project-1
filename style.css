@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+header {
+  padding: 0 10px ;
+  background-color : greenyellow;
+}
+
+.headContainer {
+  background-color: skyblue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.listContainer {
+  display: flex;
+  justify-content: space-between;
+  background-color :red;
+}
+
+.logoContainer {
+  width: 250px;
+}
+
+.navContainer {
+  width : 50%;
+}
+
+.listItem {
+  font: 1.5em Arial,sans-serif;
+}
+
+
+
+
+
+
+@media (max-width: 480px) {
+  .headContainer {
+    flex-direction: column;
+  }
+}
