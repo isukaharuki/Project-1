@@ -49,3 +49,15 @@ header {
 .body {
   
 }
+
+.mainContainer {
+  max-width: 1024px;
+}
+
+.mainContainer>div {
+  width :25%;
+}
+
+.bookCoverContainer {
+  width :100px;
+}
