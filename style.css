@@ -4,11 +4,20 @@
   padding: 0;
 }
 
+html, body {
+  margin: 0;
+  padding :0;
+}
+
+#universal {
+  max-width: 1600px;
+}
 
 header {
   padding: 0 10px ;
   background-color : greenyellow;
 }
+
 
 .headContainer {
   background-color: skyblue;
@@ -35,29 +44,37 @@ header {
   font: 1.5em Arial,sans-serif;
 }
 
-
-
-
-
-
-@media (max-width: 480px) {
-  .headContainer {
-    flex-direction: column;
-  }
-}
-
-.body {
-  
-}
-
 .mainContainer {
-  max-width: 1024px;
+  max-width: 100%;
+  display :flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  flex-direction: row;
 }
 
-.mainContainer>div {
-  width :25%;
+.card {
+  max-width: 300px;
+  background-color :blue;
+  padding: 20px;
 }
 
 .bookCoverContainer {
-  width :100px;
+  width :100%;
+  background-color :red;
+  
 }
+
+img {
+  width :100%;
+}
+
+
+
+
+@media (min-width: 480px) {
+  
+
+  
+}
+
+
